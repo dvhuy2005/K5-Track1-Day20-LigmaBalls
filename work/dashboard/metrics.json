@@ -1,0 +1,85 @@
+{
+  "window": "2026-11-17 to 2026-11-30 inclusive; all event sources available",
+  "student_group_rule": [
+    "2A",
+    "2B",
+    "3A",
+    "3B",
+    "AI20K Level 2",
+    "AI20K Level 3-4"
+  ],
+  "all_accounts": 2115,
+  "student_accounts": 2036,
+  "excluded_by_group": {
+    "(không ghi)": 53,
+    "labcoach-k3": 21,
+    "dev": 5
+  },
+  "active_any_event_all_accounts": 318,
+  "active_any_event_students": 314,
+  "active_session_students": 225,
+  "people_with_2plus_session_starts": 127,
+  "chat_only_without_session_video_notebook": 0,
+  "video_opened_pairs": 1962,
+  "video_ended_pairs": 787,
+  "video_pairs_with_known_duration_and_segments": 1964,
+  "video_80pct_unique_coverage_pairs": 846,
+  "video_80pct_unique_coverage_people": 109,
+  "video_80pct_rate_per_opened_pair_pct": 43.12,
+  "video_ended_rate_per_opened_pair_pct": 40.11,
+  "notebook_openers": 113,
+  "notebook_writers": 25,
+  "notebook_rewriters_2plus_feedback": 16,
+  "notebook_writer_rate_per_active_pct": 7.96,
+  "notebook_open_rate_per_active_pct": 35.99,
+  "chat_any_users": 101,
+  "chat_self_authored_8plus_users": 78,
+  "chat_any_rate_per_active_pct": 32.17,
+  "chat_self_authored_8plus_rate_per_active_pct": 24.84,
+  "chat_auto_button_messages": 183,
+  "chat_total_messages": 581,
+  "next_calendar_week_retained": 103,
+  "next_calendar_week_eligible": 158,
+  "next_calendar_week_retention_pct": 65.19,
+  "active_person_days_by_weekday_mon_to_sun": [
+    131,
+    130,
+    110,
+    79,
+    158,
+    105,
+    109
+  ],
+  "segments_by_active_days": {
+    "one_day": {
+      "people": 119,
+      "pct_of_active": 37.9,
+      "video_80pct_people": 13,
+      "video_80pct_people_pct": 10.92,
+      "chat_self_authored_8plus_people": 26,
+      "chat_self_authored_8plus_people_pct": 21.85,
+      "notebook_writers": 6,
+      "notebook_writers_pct": 5.04
+    },
+    "two_to_three_days": {
+      "people": 115,
+      "pct_of_active": 36.62,
+      "video_80pct_people": 43,
+      "video_80pct_people_pct": 37.39,
+      "chat_self_authored_8plus_people": 23,
+      "chat_self_authored_8plus_people_pct": 20.0,
+      "notebook_writers": 9,
+      "notebook_writers_pct": 7.83
+    },
+    "four_plus_days": {
+      "people": 80,
+      "pct_of_active": 25.48,
+      "video_80pct_people": 53,
+      "video_80pct_people_pct": 66.25,
+      "chat_self_authored_8plus_people": 29,
+      "chat_self_authored_8plus_people_pct": 36.25,
+      "notebook_writers": 10,
+      "notebook_writers_pct": 12.5
+    }
+  }
+}
